@@ -5,7 +5,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 echo 'Cloning repository'
-                git https://github.com/shruti-1234-patel/Shruti-DevOps.git
+                git https//github.com/shruti-1234-patel/Shruti-DevOps.git
             }
         }
 
